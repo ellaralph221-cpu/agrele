@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AGRELE | Agriculture Biologique & Élevage Traditionnel Amélioré</title>
+
+<meta name="description" content="AGRELE - Agriculture biologique, agroécologie, élevage traditionnel amélioré, éco-lodges et agriculture de précision à Bissono, Akom II, Cameroun.">
+
+<style>
+
+/* =========================================================
+   VARIABLES
+========================================================= */
+
+:root {
+    --vert: #176b35;
+    --vert-fonce: #0b4420;
+    --vert-clair: #2d8a4b;
+    --bleu: #1674b8;
+    --bleu-clair: #3ba4e8;
+    --rouge: #d71920;
+    --jaune: #f0b323;
+    --blanc: #ffffff;
+    --noir: #151515;
+    --gris: #f4f6f5;
+    --gris-fonce: #555;
+    --ombre: 0 8px 25px rgba(0,0,0,0.10);
+}
+
+/* =========================================================
+   BASE
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--blanc);
+    color: var(--noir);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.97);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 80px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-placeholder {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid var(--vert);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--vert);
+    font-size: 18px;
+}
+
+.logo-text strong {
+    display: block;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 11px;
+    color: var(--bleu);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+nav a {
+    padding: 8px 11px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 7px;
+}
+
+nav a:hover {
+    background: var(--vert);
+    color: white;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(rgba(8,65,30,0.82), rgba(8,65,30,0.82)),
+        linear-gradient(135deg, #174e28, #24784a);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 82px);
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: clamp(20px, 4vw, 35px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 800px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    background: var(--vert);
+    color: white;
+    transition: 0.25s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.btn-white {
+    background: white;
+    color: var(--vert);
+}
+
+.btn-blue {
+    background: var(--bleu);
+}
+
+.btn-red {
+    background: var(--rouge);
+}
+
+.btn-yellow {
+    background: var(--jaune);
+    color: #111;
+}
+
+.btn-dark {
+    background: #222;
+}
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.section {
+    padding: 90px 20px;
+}
+
+.section-light {
+    background: var(--gris);
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title h2 {
+    color: var(--vert-fonce);
+    font-size: clamp(30px, 5vw, 45px);
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--gris-fonce);
+}
+
+.line {
+    width: 80px;
+    height: 5px;
+    background: var(--rouge);
+    margin: 15px auto;
+}
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: var(--ombre);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--vert);
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.card li {
+    margin-bottom: 7px;
+}
+
+/* =========================================================
+   PRESENTATION
+========================================================= */
+
+.presentation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.presentation-box {
+    background: var(--gris);
+    padding: 35px;
+    border-left: 6px solid var(--vert);
+    border-radius: 10px;
+}
+
+.presentation-box h3 {
+    color: var(--vert);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* =========================================================
+   AGRICULTURE
+========================================================= */
+
+.agriculture-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.agri-item {
+    padding: 30px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: var(--ombre);
+}
+
+.agri-item h3 {
+    color: var(--vert);
+    margin-bottom: 12px;
+}
+
+.agri-item strong {
+    color: var(--bleu);
+}
+
+/* =========================================================
+   ECO LODGES
+========================================================= */
+
+.eco {
+    background:
+        linear-gradient(rgba(7,65,32,0.88), rgba(7,65,32,0.88)),
+        linear-gradient(135deg, #174b2b, #387c4b);
+    color: white;
+}
+
+.eco .section-title h2 {
+    color: white;
+}
+
+.eco .section-title p {
+    color: #e8f5eb;
+}
+
+.eco-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.eco-card {
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 30px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.08);
+}
+
+.eco-card h3 {
+    margin-bottom: 12px;
+}
+
+/* =========================================================
+   DRONE
+========================================================= */
+
+.drone {
+    background: #f1f8fc;
+}
+
+.drone-box {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: var(--ombre);
+    margin-bottom: 30px;
+}
+
+.drone-box h3 {
+    color: var(--bleu);
+    margin-bottom: 15px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step {
+    border-top: 5px solid var(--bleu);
+    padding: 25px;
+    background: white;
+    box-shadow: var(--ombre);
+}
+
+.step-number {
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--bleu);
+}
+
+/* =========================================================
+   CREATION DE CONTENU
+========================================================= */
+
+.content-section {
+    background: #fff;
+}
+
+.content-tools {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tool {
+    padding: 30px;
+    background: var(--gris);
+    border-radius: 12px;
+}
+
+.tool h3 {
+    color: var(--vert);
+    margin-bottom: 12px;
+}
+
+/* =========================================================
+   ACTIVITES
+========================================================= */
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+}
+
+.timeline-item {
+    background: white;
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--ombre);
+    border-left: 5px solid var(--vert);
+}
+
+.timeline-item h3 {
+    color: var(--vert);
+}
+
+/* =========================================================
+   RAPPORT JOURNALIER
+========================================================= */
+
+.report {
+    background: var(--gris);
+}
+
+.report-box {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: var(--ombre);
+}
+
+.report-box input,
+.report-box textarea,
+.report-box select {
+    width: 100%;
+    padding: 13px;
+    margin: 7px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.report-box textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =========================================================
+   LOCALISATION
+========================================================= */
+
+.location-box {
+    text-align: center;
+    padding: 50px 25px;
+    background: var(--gris);
+    border-radius: 15px;
+}
+
+.location-box h3 {
+    font-size: 30px;
+    color: var(--vert);
+    margin-bottom: 15px;
+}
+
+.map-link {
+    margin-top: 25px;
+}
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+    background: #101010;
+    color: white;
+}
+
+.contact .section-title h2 {
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    padding: 30px;
+    background: #1c1c1c;
+    border-radius: 12px;
+}
+
+.contact-card h3 {
+    color: #67b3e8;
+    margin-bottom: 12px;
+}
+
+/* =========================================================
+   MODAL / REPONSES
+========================================================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    max-width: 600px;
+    width: 100%;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    position: relative;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#modalTitle {
+    color: var(--vert);
+    margin-bottom: 15px;
+}
+
+#modalText {
+    color: #444;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #070707;
+    color: #ccc;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer strong {
+    color: white;
+}
+
+.footer-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .grid,
+    .eco-grid,
+    .content-tools,
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .presentation {
+        grid-template-columns: 1fr;
+    }
+
+    .agriculture-list {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .logo-placeholder {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-text strong {
+        font-size: 21px;
+    }
+
+    .logo-text span {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero-content {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: 2px;
+    }
+
+    .grid,
+    .eco-grid,
+    .content-tools,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 65px 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+<div class="navbar">
+
+    <a href="#accueil" class="logo-area">
+
+        <div class="logo-placeholder">
+            AG
+        </div>
+
+        <div class="logo-text">
+            <strong>AGRELE</strong>
+            <span>Agriculture Biologique & Élevage Traditionnel Amélioré</span>
+        </div>
+
+    </a>
+
+    <nav>
+
+        <a href="#accueil">Accueil</a>
+        <a href="#agriculture">Agriculture</a>
+        <a href="#elevage">Élevage</a>
+        <a href="#ecolodges">Éco-lodges</a>
+        <a href="#drone">Drone</a>
+        <a href="#contenu">Communication</a>
+        <a href="#activites">Activités</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+<!-- =========================================================
+     ACCUEIL
+========================================================= -->
+
+<section class="hero" id="accueil">
+
+<div class="hero-content">
+
+    <h1>AGRELE</h1>
+
+    <h2>
+        Agriculture Biologique,
+        Élevage Traditionnel Amélioré
+    </h2>
+
+    <p>
+        Une initiative tournée vers l'agriculture,
+        l'agroécologie, l'élevage, la valorisation du territoire,
+        les éco-lodges et l'utilisation de nouvelles technologies
+        pour mieux observer et développer les activités rurales.
+    </p>
+
+    <p>
+        📍 Bissono (Akom II), région du Sud, Cameroun
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#agriculture" class="btn btn-white">
+            🌱 Découvrir nos activités
+        </a>
+
+        <a href="#localisation" class="btn btn-yellow">
+            📍 Nous trouver
+        </a>
+
+        <button class="btn btn-blue"
+                onclick="openModal(
+                'AGRELE',
+                'AGRELE développe des activités autour de l’agriculture biologique, de l’élevage traditionnel amélioré, des éco-lodges, de la création de contenu et de l’agriculture de précision.'
+                )">
+            ℹ️ En savoir plus
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     PRESENTATION
+========================================================= -->
+
+<section class="section" id="apropos">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>À propos d'AGRELE</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Une approche qui associe agriculture,
+            élevage, environnement, technologie et valorisation
+            du territoire.
+        </p>
+
+    </div>
+
+
+    <div class="presentation">
+
+        <div>
+
+            <h3>Une vision du terrain</h3>
+
+            <p>
+                AGRELE s'inscrit dans une démarche de développement
+                des activités rurales à travers l'agriculture biologique,
+                l'amélioration des pratiques d'élevage et la valorisation
+                des ressources locales.
+            </p>
+
+            <br>
+
+            <p>
+                Le projet intègre également des outils modernes comme
+                la création de contenu numérique et l'observation aérienne
+                afin de documenter et mieux comprendre les activités
+                réalisées sur le terrain.
+            </p>
+
+            <br>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Notre approche',
+                    'L’approche présentée sur ce site repose sur la combinaison du savoir-faire de terrain, de l’agriculture, de l’élevage, de la valorisation touristique et de la technologie.'
+                    )">
+                Découvrir notre approche
+            </button>
+
+        </div>
+
+
+        <div class="presentation-box">
+
+            <h3>📍 Centre de Bissono</h3>
+
+            <p>
+                Bissono (Akom II)
+            </p>
+
+            <p>
+                Région du Sud — Cameroun
+            </p>
+
+            <br>
+
+            <a href="#localisation" class="btn btn-blue">
+                Voir la localisation
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     AGRICULTURE
+========================================================= -->
+
+<section class="section section-light" id="agriculture">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>🌱 Agriculture & Agroécologie</h2>
+
+        <div class="line"></div>
+
+        <p>
+            L'agriculture constitue un axe important des activités
+            d'AGRELE.
+        </p>
+
+    </div>
+
+
+    <div class="agriculture-list">
+
+        <div class="agri-item">
+
+            <h3>🍌 Cultures agricoles</h3>
+
+            <p>
+                Les activités de terrain comprennent notamment
+                le suivi des parcelles et des cultures.
+            </p>
+
+            <p>
+                Les ateliers mentionnés comprennent les
+                <strong>bananiers</strong> et les parcelles agricoles.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Cultures agricoles',
+                    'Les activités agricoles comprennent le suivi des parcelles et la documentation des travaux réalisés sur le terrain, notamment autour des cultures comme les bananiers.'
+                    )">
+                Voir les informations
+            </button>
+
+        </div>
+
+
+        <div class="agri-item">
+
+            <h3>🍫 Cacao</h3>
+
+            <p>
+                Les parcelles de cacao peuvent également faire
+                l'objet d'observations et d'inspections.
+            </p>
+
+            <p>
+                Ces observations peuvent être complétées par
+                l'utilisation d'outils d'agriculture de précision.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Parcelles de cacao',
+                    'Le module drone prévoit notamment l’inspection de parcelles de bananiers et de cacao afin d’observer l’état général des cultures.'
+                    )">
+                En savoir plus
+            </button>
+
+        </div>
+
+
+        <div class="agri-item">
+
+            <h3>🌿 Agroécologie</h3>
+
+            <p>
+                L'agroécologie permet de valoriser les pratiques
+                agricoles adaptées au contexte local.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Agroécologie',
+                    'AGRELE met en avant l’agriculture biologique et les pratiques agroécologiques dans son orientation générale.'
+                    )">
+                Découvrir
+            </button>
+
+        </div>
+
+
+        <div class="agri-item">
+
+            <h3>📊 Suivi des parcelles</h3>
+
+            <p>
+                L'observation des parcelles permet de documenter
+                les travaux et les éventuelles anomalies observées.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Suivi agricole',
+                    'Le suivi peut comprendre l’observation des cultures, la documentation des travaux et l’utilisation de données issues des inspections de terrain et aériennes.'
+                    )">
+                Voir le fonctionnement
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     ELEVAGE
+========================================================= -->
+
+<section class="section" id="elevage">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>🐓 Élevage traditionnel amélioré</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Valoriser les méthodes traditionnelles tout en recherchant
+            leur amélioration.
+        </p>
+
+    </div>
+
+
+    <div class="grid">
+
+        <div class="card">
+
+            <div class="card-icon">🐔</div>
+
+            <h3>Élevage</h3>
+
+            <p>
+                L'élevage traditionnel amélioré constitue l'un des
+                domaines associés à l'identité d'AGRELE.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Élevage',
+                    'AGRELE se présente comme une initiative intégrant l’élevage traditionnel amélioré dans ses activités.'
+                    )">
+                En savoir plus
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">🌾</div>
+
+            <h3>Production locale</h3>
+
+            <p>
+                L'élevage peut être intégré à une approche globale
+                de valorisation des activités rurales.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Production locale',
+                    'La production agricole et l’élevage peuvent être présentés et documentés dans le cadre des activités d’AGRELE.'
+                    )">
+                Découvrir
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">♻️</div>
+
+            <h3>Approche durable</h3>
+
+            <p>
+                L'objectif est de mettre en relation les différentes
+                activités du site et du centre.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Approche durable',
+                    'L’agriculture, l’élevage et la valorisation du territoire sont présentés comme des activités complémentaires du projet.'
+                    )">
+                Voir l'approche
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     ECO LODGES
+========================================================= -->
+
+<section class="section eco" id="ecolodges">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>🏡 AGRELE Eco-Lodges</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Un espace associé à la valorisation du territoire
+            et à l'accueil.
+        </p>
+
+    </div>
+
+
+    <div class="eco-grid">
+
+        <div class="eco-card">
+
+            <h3>🌳 Nature</h3>
+
+            <p>
+                Une immersion dans un environnement naturel
+                et rural.
+            </p>
+
+            <br>
+
+            <button class="btn btn-white"
+                    onclick="openModal(
+                    'Nature',
+                    'Les Eco-Lodges s’inscrivent dans la valorisation de l’environnement et du territoire autour du centre.'
+                    )">
+                Découvrir
+            </button>
+
+        </div>
+
+
+        <div class="eco-card">
+
+            <h3>🏠 Éco-lodges</h3>
+
+            <p>
+                Un volet du projet consacré aux espaces
+                d'accueil et à leur valorisation.
+            </p>
+
+            <br>
+
+            <button class="btn btn-white"
+                    onclick="openModal(
+                    'Eco-Lodges',
+                    'Les Eco-Lodges font partie des zones mentionnées dans les activités d’observation et de valorisation du centre.'
+                    )">
+                En savoir plus
+            </button>
+
+        </div>
+
+
+        <div class="eco-card">
+
+            <h3>📸 Valorisation</h3>
+
+            <p>
+                Les espaces peuvent être documentés par des photos,
+                vidéos et contenus numériques.
+            </p>
+
+            <br>
+
+            <button class="btn btn-yellow"
+                    onclick="document.getElementById('contenu').scrollIntoView();">
+                Voir la communication
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     DRONE
+========================================================= -->
+
+<section class="section drone" id="drone">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>🚁 Drone & Agriculture de précision</h2>
+
+        <div class="line"></div>
+
+        <p>
+            « Observer de haut pour mieux cultiver en bas. »
+        </p>
+
+    </div>
+
+
+    <div class="drone-box">
+
+        <h3>🎯 Objectifs de l'atelier</h3>
+
+        <p>
+            L'atelier drone permet d'introduire l'observation aérienne
+            dans les activités du centre.
+        </p>
+
+        <br>
+
+        <ul>
+            <li>Prise en main et préparation du drone.</li>
+            <li>Respect des règles de sécurité.</li>
+            <li>Observation aérienne des parcelles.</li>
+            <li>Inspection des cultures.</li>
+            <li>Observation des Eco-Lodges.</li>
+            <li>Maintenance de base du matériel.</li>
+        </ul>
+
+    </div>
+
+
+    <div class="steps">
+
+        <div class="step">
+
+            <div class="step-number">01</div>
+
+            <h3>Préparation</h3>
+
+            <p>
+                Assemblage, protections d'hélices, batterie
+                et connexion de la radiocommande.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Étape 1 — Préparation',
+                    'La préparation comprend notamment le montage des protections d’hélices, la vérification de la batterie et la connexion de la radiocommande au smartphone.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">02</div>
+
+            <h3>Sécurité</h3>
+
+            <p>
+                Vérification de la zone de décollage,
+                des conditions météo et du périmètre de sécurité.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Étape 2 — Sécurité',
+                    'La zone de décollage doit être dégagée. Les conditions météorologiques doivent être vérifiées et les personnes présentes doivent rester à distance du drone pendant l’armement.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">03</div>
+
+            <h3>Inspection</h3>
+
+            <p>
+                Observation des parcelles et identification
+                des anomalies visibles depuis les airs.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Étape 3 — Inspection',
+                    'L’exercice d’inspection concerne notamment les parcelles de bananiers et de cacao. Les anomalies visuelles peuvent être consignées dans le rapport journalier.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <br><br>
+
+    <div class="drone-box">
+
+        <h3>📋 Rapport après vol</h3>
+
+        <p>
+            Les informations pouvant être consignées comprennent :
+        </p>
+
+        <br>
+
+        <ul>
+            <li>Temps de vol total.</li>
+            <li>Nombre de batteries consommées.</li>
+            <li>Zones inspectées.</li>
+            <li>Anomalies visuelles détectées.</li>
+            <li>État des hélices et de la structure.</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     CREATION DE CONTENU
+========================================================= -->
+
+<section class="section content-section" id="contenu">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>📹 Création de contenu</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Maîtriser le geste sur le terrain,
+            savoir le transmettre à l'écran.
+        </p>
+
+    </div>
+
+
+    <div class="content-tools">
+
+        <div class="tool">
+
+            <h3>🎙️ Audio</h3>
+
+            <p>
+                Positionnement du microphone et contrôle du niveau
+                d'entrée audio pour obtenir une voix claire.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Capture audio',
+                    'La formation prévoit le positionnement correct du micro cravate ou canon afin de limiter les bruits parasites et obtenir une voix claire.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+
+        <div class="tool">
+
+            <h3>💡 Éclairage</h3>
+
+            <p>
+                Utilisation d'une torche LED pour les tournages
+                sous couvert forestier ou en intérieur.
+            </p>
+
+            <button class="btn btn-yellow"
+                    onclick="openModal(
+                    'Éclairage',
+                    'L’éclairage doit être adapté aux conditions de tournage, notamment dans les zones d’ombre et les espaces intérieurs.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+
+        <div class="tool">
+
+            <h3>📱 Cadrage</h3>
+
+            <p>
+                Utilisation d'un trépied, d'une cage mobile
+                et d'une télécommande Bluetooth.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Stabilité et cadrage',
+                    'Le smartphone peut être fixé sur une cage ergonomique ou un trépied pour réaliser des plans fixes et des suivis plus fluides.'
+                    )">
+                Détails
+            </button>
+
+        </div>
+
+
+        <div class="tool">
+
+            <h3>🗣️ Présence à l'image</h3>
+
+            <p>
+                Développer une présentation claire,
+                précise et adaptée aux contenus courts.
+            </p>
+
+            <button class="btn"
+                    onclick="openModal(
+                    'Communication',
+                    'Le référentiel prévoit de transmettre un message technique clair en moins de 60 secondes pour les capsules et rapports vidéo.'
+                    )">
+                Découvrir
+            </button>
+
+        </div>
+
+
+        <div class="tool">
+
+            <h3>🎬 Rapport vidéo</h3>
+
+            <p>
+                Une capsule vidéo peut résumer les réalisations
+                de la journée sur les différents ateliers.
+            </p>
+
+            <button class="btn btn-red"
+                    onclick="openModal(
+                    'Rapport Journalier Vidéo',
+                    'Le Rapport Journalier Vidéo peut prendre la forme d’une capsule d’environ une minute présentant les réalisations du jour sur les ateliers.'
+                    )">
+                Voir le principe
+            </button>
+
+        </div>
+
+
+        <div class="tool">
+
+            <h3>🌾 Valorisation</h3>
+
+            <p>
+                Documenter les récoltes, les transformations
+                et les produits pour les partenaires et la boutique.
+            </p>
+
+            <button class="btn btn-blue"
+                    onclick="openModal(
+                    'Valorisation des produits',
+                    'La création de contenu permet de documenter les processus de transformation, les récoltes et les produits destinés à la valorisation.'
+                    )">
+                Découvrir
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     ACTIVITES
+========================================================= -->
+
+<section class="section section-light" id="activites">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>📅 Nos activités</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Plusieurs ateliers peuvent être intégrés aux activités
+            de Génération AGRELE.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <h3>🌱 Agriculture</h3>
+
+            <p>
+                Travail et observation sur les parcelles agricoles,
+                notamment les bananiers et le cacao.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>🏡 Éco-Lodges</h3>
+
+            <p>
+                Observation, valorisation et documentation
+                des espaces liés aux Eco-Lodges.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>🌊 Rivière</h3>
+
+            <p>
+                La rivière fait partie des zones pouvant être
+                documentées dans les rapports et activités du centre.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>🚁 Drone</h3>
+
+            <p>
+                Reconnaissance aérienne, observation des parcelles
+                et identification d'anomalies visibles.
+            </p>
+
+        </div>
+
+
+        <div class="timeline-item">
+
+            <h3>📹 Création de contenu</h3>
+
+            <p>
+                Réalisation de photos, vidéos, capsules techniques
+                et rapports vidéo.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     RAPPORT JOURNALIER
+========================================================= -->
+
+<section class="section report" id="rapport">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>📝 Rapport Journalier</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Formulaire de démonstration pour structurer
+            les informations d'une activité.
+        </p>
+
+    </div>
+
+
+    <div class="report-box">
+
+        <label>Date</label>
+
+        <input type="date" id="dateRapport">
+
+
+        <label>Atelier</label>
+
+        <select id="atelierRapport">
+
+            <option>Agriculture</option>
+            <option>Éco-Lodges</option>
+            <option>Rivière</option>
+            <option>Drone</option>
+            <option>Création de contenu</option>
+            <option>Élevage</option>
+
+        </select>
+
+
+        <label>Activité réalisée</label>
+
+        <textarea
+            id="activiteRapport"
+            placeholder="Décrivez l'activité réalisée..."></textarea>
+
+
+        <label>Observations</label>
+
+        <textarea
+            id="observationRapport"
+            placeholder="Ajoutez vos observations..."></textarea>
+
+
+        <button class="btn"
+                onclick="genererRapport()">
+            Générer le résumé
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     LOCALISATION
+========================================================= -->
+
+<section class="section" id="localisation">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>📍 Localisation</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Retrouvez AGRELE à Bissono (Akom II),
+            dans la région du Sud au Cameroun.
+        </p>
+
+    </div>
+
+
+    <div class="location-box">
+
+        <h3>AGRELE — Bissono</h3>
+
+        <p>
+            📍 Bissono (Akom II)
+        </p>
+
+        <p>
+            Région du Sud — Cameroun
+        </p>
+
+        <div class="map-link">
+
+            <a
+                href="https://maps.app.goo.gl/6fYzPokkMzZSuc1R6?g_st=aw"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-blue">
+
+                🗺️ Ouvrir la localisation Google Maps
+
+            </a>
+
+        </div>
+
+        <br>
+
+        <button
+            class="btn"
+            onclick="openModal(
+            'Localisation AGRELE',
+            'AGRELE est situé à Bissono (Akom II), dans la région du Sud au Cameroun. Utilisez le bouton Google Maps pour ouvrir la localisation.'
+            )">
+
+            📍 Informations
+
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section class="section contact" id="contact">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <h2>📞 Contact</h2>
+
+        <div class="line"></div>
+
+        <p>
+            Pour obtenir davantage d'informations sur AGRELE,
+            contactez le fondateur.
+        </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+
+            <h3>👤 Fondateur</h3>
+
+            <p>
+                <strong>Elom Étienne Rostand</strong>
+            </p>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <h3>📱 Téléphone</h3>
+
+            <p>
+                6 99 71 88 14
+            </p>
+
+            <br>
+
+            <a
+                href="tel:+237699718814"
+                class="btn btn-blue">
+
+                📞 Appeler
+
+            </a>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <h3>📍 Localisation</h3>
+
+            <p>
+                Bissono (Akom II)
+                <br>
+                Région du Sud
+                <br>
+                Cameroun
+            </p>
+
+            <br>
+
+            <a
+                href="https://maps.app.goo.gl/6fYzPokkMzZSuc1R6?g_st=aw"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-yellow">
+
+                🗺️ Google Maps
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <p>
+        <strong>AGRELE</strong>
+    </p>
+
+    <p>
+        Agriculture Biologique,
+        Élevage Traditionnel Amélioré
+    </p>
+
+    <p>
+        Bissono (Akom II) — Région du Sud — Cameroun
+    </p>
+
+
+    <div class="footer-links">
+
+        <a href="#accueil">Accueil</a>
+
+        <a href="#agriculture">Agriculture</a>
+
+        <a href="#drone">Drone</a>
+
+        <a href="#contenu">Communication</a>
+
+        <a href="#localisation">Localisation</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+    <br>
+
+    <p>
+        © 2026 AGRELE — Tous droits réservés.
+    </p>
+
+</footer>
+
+
+<!-- =========================================================
+     MODAL
+========================================================= -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <button
+            class="close"
+            onclick="closeModal()">
+            ×
+        </button>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalText"></p>
+
+        <br>
+
+        <button
+            class="btn"
+            onclick="closeModal()">
+            Fermer
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+function openModal(title, text) {
+
+    document.getElementById("modalTitle").textContent = title;
+
+    document.getElementById("modalText").textContent = text;
+
+    document.getElementById("modal").classList.add("active");
+
+}
+
+function closeModal() {
+
+    document.getElementById("modal").classList.remove("active");
+
+}
+
+
+/* Fermer en cliquant à l'extérieur */
+
+document.getElementById("modal").addEventListener("click", function(event) {
+
+    if(event.target === this) {
+
+        closeModal();
+
+    }
+
+});
+
+
+/* =========================================================
+   RAPPORT
+========================================================= */
+
+function genererRapport() {
+
+    const date = document.getElementById("dateRapport").value;
+
+    const atelier = document.getElementById("atelierRapport").value;
+
+    const activite = document.getElementById("activiteRapport").value;
+
+    const observation = document.getElementById("observationRapport").value;
+
+
+    if(!date || !activite) {
+
+        openModal(
+            "Informations manquantes",
+            "Veuillez renseigner au minimum la date et l'activité réalisée."
+        );
+
+        return;
+
+    }
+
+
+    const texte =
+
+        "Rapport du " + date +
+        "\n\nAtelier : " + atelier +
+        "\n\nActivité : " + activite +
+        "\n\nObservations : " +
+        (observation || "Aucune observation renseignée.");
+
+
+    openModal(
+        "Rapport généré",
+        texte
+    );
+
+}
+
+
+/* =========================================================
+   ESC POUR FERMER
+========================================================= */
+
+document.addEventListener("keydown", function(event) {
+
+    if(event.key === "Escape") {
+
+        closeModal();
+
+    }
+
+});
+
+
+/* =========================================================
+   DATE AUTOMATIQUE
+========================================================= */
+
+const dateInput = document.getElementById("dateRapport");
+
+if(dateInput) {
+
+    const aujourdHui = new Date();
+
+    const annee = aujourdHui.getFullYear();
+
+    const mois = String(aujourdHui.getMonth() + 1).padStart(2, "0");
+
+    const jour = String(aujourdHui.getDate()).padStart(2, "0");
+
+    dateInput.value = annee + "-" + mois + "-" + jour;
+
+}
+
+</script>
+
+</body>
+</html>
